@@ -1,0 +1,6 @@
+building,role,cube_capacity,cube_used,utilization
+BLD-1,forward,1065.4,611.2,0.574
+BLD-2,forward,781.3,713.2,0.913
+BLD-3,forward,923.4,917.8,0.994
+BLD-4,forward,781.3,776.5,0.994
+STORAGE,storage,294.1,249.9,0.85
